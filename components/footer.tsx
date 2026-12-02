@@ -5,8 +5,8 @@ import { externalFooterLinks, footerPages } from "@/lib/footer-pages"
 import { CookieSettingsButton } from "@/components/cookie-settings-button"
 
 const socialLinks = [
-  { icon: Instagram, label: "Instagram", href: "#" },
-  { icon: Facebook, label: "Facebook", href: "#" },
+  { icon: Instagram, label: "Instagram", href: "https://www.instagram.com/greeksteps09/" },
+  { icon: Facebook, label: "Facebook", href: "https://www.facebook.com/profile.php?id=61590037364511" },
 ]
 
 const linkClass = "text-sm text-background/80 transition-colors hover:text-background"
@@ -53,7 +53,12 @@ export function Footer() {
           </div>
 
           <div className="flex flex-col gap-4 lg:items-end lg:text-right">
-            <p className="font-serif text-2xl font-semibold tracking-wide">Greek Steps</p>
+            <div className="flex flex-col gap-1">
+              <p className="font-serif text-2xl font-semibold tracking-wide">Greek Steps</p>
+              <p className="text-pretty text-base leading-relaxed text-background/80">
+                Agenție de turism intermediară în curs de licențiere – Exclusiv Online
+              </p>
+            </div>
             <Image
               src="/images/greek-steps-logo.jpg"
               alt="Greek Steps – Pentru cei cu suflet Elen. Travel – Language"
@@ -96,6 +101,8 @@ export function Footer() {
                 <a
                   key={social.label}
                   href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={social.label}
                   className="text-background/70 transition-colors hover:text-background"
                 >
@@ -108,8 +115,19 @@ export function Footer() {
 
         <div className="flex flex-col gap-2 border-t border-background/20 pt-8 text-center text-base leading-relaxed text-background/70 lining-nums">
           <p className="text-pretty">
-            GREEK STEPS SRL; Licență de Turism: În curs de licențiere; CUI: 55171636; J2026043697003, Brevet de
-            Turism nr. 11713/ 04.12.2006; Punct de lucru – Exclusiv ONLINE
+            GREEKSTEPS.RO este un website aflat în proprietatea agenției de turism GREEK STEPS – agenție de turism
+            intermediară cu activitate exclusiv online
+          </p>
+          <p className="text-pretty">
+            Societatea comercială GREEK STEPS SRL este o agenție de turism intermediară cu activitate exclusiv online,
+            cod CAEN 7911.
+          </p>
+          <p className="text-pretty">
+            GREEK STEPS SRL; CUI: 55171636; J2026043697003; Licență de turism – în curs de eliberare, Brevet de turism
+            nr. 11713/ 04.12.2006; Punct de lucru – EXCLUSIV ONLINE
+          </p>
+          <p className="text-pretty">
+            Sediu social: Mun. București, Sector 3, Str. Baba Novac nr. 8A, bl. A, sc. A, et. 11-12, ap. 1103, camera 1
           </p>
           <p>&copy; 2026 Greek Steps. All rights reserved.</p>
         </div>
