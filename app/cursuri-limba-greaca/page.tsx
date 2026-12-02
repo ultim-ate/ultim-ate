@@ -34,11 +34,9 @@ export default function CursuriLimbaGreacaPage() {
                   href={`/cursuri-limba-greaca/${course.slug}`}
                   className="group flex flex-col gap-1 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--culture-heading)]"
                 >
-                  <h2
-                    lang="el"
-                    className="text-xl font-semibold tracking-wide text-[var(--culture-heading)] underline-offset-4 group-hover:underline md:text-2xl"
-                  >
-                    {course.greek}
+                  <h2 className="text-xl font-semibold tracking-wide text-[var(--culture-heading)] underline-offset-4 group-hover:underline md:text-2xl">
+                    <span lang="el">{course.greek}</span>
+                    <span className="font-normal italic tracking-normal"> - {course.translation}</span>
                   </h2>
                   {course.lines.map((line) => (
                     <p key={line} className="text-base leading-relaxed">

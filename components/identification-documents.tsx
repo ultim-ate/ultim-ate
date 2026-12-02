@@ -70,6 +70,31 @@ export function IdentificationDocuments({ title }: { title: string }) {
     <div className="mx-auto flex max-w-6xl flex-col gap-8 px-6 pb-20 pt-40 lg:px-8 lg:pt-48">
       <h1 className="text-3xl font-bold uppercase tracking-wide md:text-4xl">{title}</h1>
 
+      <div className="flex flex-col gap-2 text-pretty text-lg leading-relaxed lining-nums">
+        <p>
+          Societatea comercială GREEK STEPS SRL este o agenție de turism intermediară cu activitate exclusiv online,
+          cod CAEN 7911.
+        </p>
+        <p>
+          GREEK STEPS SRL; CUI: 55171636; J2026043697003; Licență de turism – în curs de eliberare, Brevet de turism
+          nr. 11713/ 04.12.2006; Punct de lucru – EXCLUSIV ONLINE
+        </p>
+        <p>
+          Sediu social: Mun. București, Sector 3, Str. Baba Novac nr. 8A, bl. A, sc. A, et. 11-12, ap. 1103, camera 1.
+        </p>
+        <p>CONT LEI: RO66INGB0000999920226648</p>
+        <p>
+          Date de contact: e-mail:{" "}
+          <a href="mailto:contact@greeksteps.ro" className="underline underline-offset-4">
+            contact@greeksteps.ro
+          </a>{" "}
+          tel.:{" "}
+          <a href="tel:+40726803296" className="underline underline-offset-4">
+            0726803296
+          </a>
+        </p>
+      </div>
+
       <div className="flex flex-col items-center justify-center gap-6 sm:flex-row">
         <div className="w-full sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]">
           <DocumentCard doc={brevet} priority />

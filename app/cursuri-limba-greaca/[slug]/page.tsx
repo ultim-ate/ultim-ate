@@ -40,8 +40,9 @@ export default async function GreekCoursePage({ params }: { params: Promise<{ sl
           </Link>
 
           <header className="flex flex-col gap-10 pb-6 pt-2">
-            <h1 lang="el" className="text-2xl font-semibold tracking-wide text-[var(--culture-heading)] md:text-3xl">
-              {course.greek}
+            <h1 className="text-2xl font-semibold tracking-wide text-[var(--culture-heading)] md:text-3xl">
+              <span lang="el">{course.greek}</span>
+              <span className="font-normal italic tracking-normal"> - {course.translation}</span>
             </h1>
             <div className="flex flex-col gap-1">
               {course.lines.map((line) => (

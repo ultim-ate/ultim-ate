@@ -31,17 +31,13 @@ export default async function FooterInfoPage({ params }: { params: Promise<{ slu
       ) : page.slug === "politica-de-confidentialitate" ? (
         <LegalDocument title={page.title} html={privacyPolicyHtml} />
       ) : page.slug === "modalitati-de-plata" ? (
-        <div className="mx-auto flex max-w-3xl flex-col gap-6 px-6 pb-20 pt-40 lg:px-8 lg:pt-48">
+        <div className="mx-auto flex max-w-3xl flex-col gap-10 px-6 pb-20 pt-40 lg:px-8 lg:pt-48">
           <h1 className="text-3xl font-bold uppercase tracking-wide md:text-4xl">{page.title}</h1>
-          <ul className="flex list-disc flex-col gap-4 pl-6 text-pretty text-lg leading-relaxed md:text-xl">
-            <li>
-              <strong className="font-semibold">Transfer bancar</strong> – datele necesare efectuării plății vor fi
-              comunicate odată cu confirmarea serviciului ales.
-            </li>
-            <li>
-              <strong className="font-semibold">Link de plată</strong>
-            </li>
-          </ul>
+          <p className="text-pretty text-lg leading-relaxed md:text-xl">
+            <strong className="font-semibold">Transfer bancar</strong> – plata serviciilor turistice se efectuează prin
+            transfer bancar, conform condițiilor comunicate în oferta de rezervare. Datele bancare și termenul de plată
+            vor fi transmise clientului înainte de efectuarea plății.
+          </p>
         </div>
       ) : (
         <ComingSoon title={page.title} />
