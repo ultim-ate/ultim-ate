@@ -118,10 +118,7 @@ export function Footer() {
             GREEKSTEPS.RO este un website aflat în proprietatea agenției de turism GREEK STEPS – agenție de turism
             intermediară cu activitate exclusiv online
           </p>
-          <p className="text-pretty">
-            Societatea comercială GREEK STEPS SRL este o agenție de turism intermediară cu activitate exclusiv online,
-            cod CAEN 7911.
-          </p>
+
           <p className="text-pretty">
             GREEK STEPS SRL; CUI: 55171636; J2026043697003; Licență de turism – în curs de eliberare, Brevet de turism
             nr. 11713/ 04.12.2006; Punct de lucru – EXCLUSIV ONLINE
