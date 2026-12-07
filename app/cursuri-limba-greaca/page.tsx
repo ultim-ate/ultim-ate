@@ -6,6 +6,13 @@ import { CourseBackdrop } from "@/components/course-backdrop"
 import { GuideDownload } from "@/components/guide-download"
 import { greekCourses } from "@/lib/greek-courses"
 
+const languagePrograms = [
+  { title: "English for Cambridge Exams", subtitle: "Engleză pentru copii și adolescenți" },
+  { title: "Engleză pentru Bacalaureat" },
+  { title: "Engleză pentru Admitere", subtitle: "Academia de Poliție și Școlile MAI" },
+  { title: "Romanian for Foreigners", subtitle: "Speak Romanian. Live Romania." },
+]
+
 export const metadata: Metadata = {
   title: "Cursuri limba greacă | Greek Steps",
   description:
@@ -22,7 +29,7 @@ export default function CursuriLimbaGreacaPage() {
   return (
     <>
       <Header solid />
-      <main lang="ro" className="relative isolate min-h-screen font-sans text-[var(--course-text)]">
+      <main lang="ro" className="relative isolate min-h-screen font-sans font-medium text-[var(--course-text)]">
         <CourseBackdrop />
         <div className="mx-auto flex max-w-4xl flex-col gap-10 px-6 pb-20 pt-40 lg:px-8 lg:pt-52">
           <h1 className="text-2xl font-bold text-[var(--culture-heading)] md:text-3xl">Cursuri limba greacă</h1>
@@ -34,9 +41,16 @@ export default function CursuriLimbaGreacaPage() {
                   href={`/cursuri-limba-greaca/${course.slug}`}
                   className="group flex flex-col gap-1 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--culture-heading)]"
                 >
-                  <h2 className="text-xl font-semibold tracking-wide text-[var(--culture-heading)] underline-offset-4 group-hover:underline md:text-2xl">
-                    <span lang="el">{course.greek}</span>
-                    <span className="font-normal italic tracking-normal"> - {course.translation}</span>
+                  <h2 className="flex flex-col text-pretty text-[var(--culture-heading)] underline-offset-4 group-hover:underline md:block">
+                    <span lang="el" className="text-xl font-bold tracking-wide md:text-2xl">
+                      {course.greek}
+                    </span>
+                    <span className="text-lg font-normal italic tracking-normal md:text-xl">
+                      <span aria-hidden="true" className="hidden md:inline">
+                        {" - "}
+                      </span>
+                      {course.translation}
+                    </span>
                   </h2>
                   {course.lines.map((line) => (
                     <p key={line} className="text-base leading-relaxed">
@@ -48,15 +62,26 @@ export default function CursuriLimbaGreacaPage() {
             ))}
           </ul>
 
-          <section aria-labelledby="pregatire-lingvistica" className="flex flex-col gap-4">
+          <section aria-labelledby="pregatire-lingvistica" className="flex flex-col gap-8">
             <h2 id="pregatire-lingvistica" className="text-2xl font-bold text-[var(--culture-heading)] md:text-3xl">
               Pregătire lingvistică
             </h2>
-            <ul className="flex list-disc flex-col gap-2 pl-6 text-base leading-relaxed">
-              <li>English for Cambridge Exams – Engleză pentru copii și adolescenți</li>
-              <li>Engleză pentru Bacalaureat</li>
-              <li>Engleză pentru Admitere – Academia de Poliție și Școlile MAI</li>
-              <li>Romanian for Foreigners – Speak Romanian. Live Romania.</li>
+            <ul className="flex flex-col gap-8">
+              {languagePrograms.map((program) => (
+                <li key={program.title}>
+                  <h3 className="flex flex-col text-pretty text-[var(--culture-heading)] md:block">
+                    <span className="text-xl font-bold tracking-wide md:text-2xl">{program.title}</span>
+                    {program.subtitle ? (
+                      <span className="text-lg font-normal italic tracking-normal md:text-xl">
+                        <span aria-hidden="true" className="hidden md:inline">
+                          {" - "}
+                        </span>
+                        {program.subtitle}
+                      </span>
+                    ) : null}
+                  </h3>
+                </li>
+              ))}
             </ul>
           </section>
 
