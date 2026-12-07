@@ -15,7 +15,7 @@ const navLinks = [
   { name: "Planifică vacanța", href: "explore" },
   { name: "Din Călătoriile Mele", href: "/din-calatoriile-mele" },
   { name: "Grecia Altfel", href: "/grecia-altfel" },
-  { name: "Cursuri limba greacă", href: "/cursuri-limba-greaca" },
+  { name: "Cursuri", href: "/cursuri-limba-greaca" },
   { name: "B2B/ Parteneri", href: "/exploreaza/b2b-parteneri" },
   { name: "Contact", href: "/contact" },
 ]
