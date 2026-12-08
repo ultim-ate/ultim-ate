@@ -16,14 +16,25 @@ const inter = Inter({
   variable: "--font-sans"
 });
 
+const siteTitle = 'Greek Steps | Travel & Language'
+const siteDescription =
+  'Vacanțe, experiențe turistice și călătorii personalizate. Cursuri de limba neogreacă și engleză.'
+
 export const metadata: Metadata = {
-  title: 'Greek Steps | Unforgettable Mediterranean Journeys',
-  description: 'Greek Steps helps you experience the magic of Greece - from ancient ruins to pristine beaches, vibrant cities, and serene islands. Plan your perfect Greek adventure today.',
+  metadataBase: new URL('https://greeksteps.ro'),
+  title: siteTitle,
+  description: siteDescription,
   openGraph: {
-    title: 'Greek Steps | Unforgettable Mediterranean Journeys',
-    description: 'Experience the magic of Greece with Greek Steps, from ancient ruins to pristine beaches, vibrant cities, and serene islands.',
+    title: siteTitle,
+    description: siteDescription,
     siteName: 'Greek Steps',
+    locale: 'ro_RO',
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: siteTitle,
+    description: siteDescription,
   },
   generator: 'v0.app',
   icons: {
@@ -51,7 +62,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-background">
+    <html lang="ro" className="bg-background">
       <body className={`${cormorant.variable} ${inter.variable} font-serif antialiased`}>
         {children}
         <Footer />
