@@ -124,12 +124,12 @@ export function Footer() {
 
         <div className="flex flex-col gap-2 border-t border-background/20 pt-8 text-center text-base leading-relaxed text-background/70 lining-nums">
           <p className="text-pretty">
-            GREEKSTEPS.RO este un website aflat în proprietatea agenției de turism GREEK STEPS – agenție de turism
+            GREEKSTEPS.RO este un website oficial al GREEK STEPS SRL – agenție de turism
             intermediară cu activitate exclusiv online
           </p>
 
           <p className="text-pretty">
-            GREEK STEPS SRL; CUI: 55171636; J2026043697003; Licență de turism – în curs de eliberare, Brevet de turism
+            GREEK STEPS SRL; CUI: 55171636; J2026043697003; Licență de turism – în curs de obținere, Brevet de turism
             nr. 11713/ 04.12.2006; Punct de lucru – EXCLUSIV ONLINE
           </p>
           <p className="text-pretty">
