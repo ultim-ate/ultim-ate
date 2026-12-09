@@ -76,7 +76,7 @@ export function IdentificationDocuments({ title }: { title: string }) {
           cod CAEN 7911.
         </p>
         <p>
-          GREEK STEPS SRL; CUI: 55171636; J2026043697003; Licență de turism – în curs de eliberare, Brevet de turism
+          GREEK STEPS SRL; CUI: 55171636; J2026043697003; Licență de turism – în curs de obținere, Brevet de turism
           nr. 11713/ 04.12.2006; Punct de lucru – EXCLUSIV ONLINE
         </p>
         <p>
