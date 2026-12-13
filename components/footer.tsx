@@ -132,9 +132,7 @@ export function Footer() {
             GREEK STEPS SRL; CUI: 55171636; J2026043697003; Licență de turism – în curs de obținere, Brevet de turism
             nr. 11713/ 04.12.2006; Punct de lucru – EXCLUSIV ONLINE
           </p>
-          <p className="text-pretty">
-            Sediu social: Mun. București, Sector 3, Str. Baba Novac nr. 8A, bl. A, sc. A, et. 11-12, ap. 1103, camera 1
-          </p>
+
           <p>&copy; 2026 Greek Steps. All rights reserved.</p>
         </div>
       </div>
