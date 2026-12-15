@@ -5,7 +5,7 @@ import Link from "next/link"
 import { ChevronDown, Heart, Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu"
-import { exploreMenu, isExploreGroup } from "@/lib/explore"
+import { exploreHref, exploreMenu, isExploreGroup } from "@/lib/explore"
 import { LanguageSwitcher } from "@/components/language-switcher"
 import { QuoteDialog } from "@/components/quote-dialog"
 
@@ -158,7 +158,7 @@ export function Header({ solid = false }: { solid?: boolean }) {
                                 asChild
                                 className="cursor-pointer rounded-none py-2.5 pl-8 pr-4 text-base text-background/85 focus:bg-background/15 focus:text-background"
                               >
-                                <Link href={`/exploreaza/${child.slug}`}>{child.name}</Link>
+                                <Link href={exploreHref(child)}>{child.name}</Link>
                               </DropdownMenuItem>
                             ))}
                         </Fragment>
@@ -168,7 +168,7 @@ export function Header({ solid = false }: { solid?: boolean }) {
                           asChild
                           className="cursor-pointer rounded-none px-4 py-3 text-base text-background focus:bg-background/15 focus:text-background"
                         >
-                          <Link href={`/exploreaza/${item.slug}`}>{item.name}</Link>
+                          <Link href={exploreHref(item)}>{item.name}</Link>
                         </DropdownMenuItem>
                       ),
                     )}
@@ -212,7 +212,7 @@ export function Header({ solid = false }: { solid?: boolean }) {
                                 {item.children.map((child) => (
                                   <li key={child.slug}>
                                     <Link
-                                      href={`/exploreaza/${child.slug}`}
+                                      href={exploreHref(child)}
                                       onClick={() => setIsMobileMenuOpen(false)}
                                       className="block py-2 text-base text-foreground hover:text-primary"
                                     >
@@ -226,7 +226,7 @@ export function Header({ solid = false }: { solid?: boolean }) {
                         ) : (
                           <li key={item.slug}>
                             <Link
-                              href={`/exploreaza/${item.slug}`}
+                              href={exploreHref(item)}
                               onClick={() => setIsMobileMenuOpen(false)}
                               className="block py-2 text-base text-foreground hover:text-primary"
                             >

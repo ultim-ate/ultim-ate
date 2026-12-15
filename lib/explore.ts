@@ -1,4 +1,8 @@
-export type ExploreLink = { slug: string; name: string }
+export type ExploreLink = { slug: string; name: string; href?: string }
+
+export function exploreHref(link: ExploreLink) {
+  return link.href ?? `/exploreaza/${link.slug}`
+}
 
 export type ExploreGroup = { label: string; children: ExploreLink[] }
 
@@ -35,6 +39,11 @@ export const exploreMenu: ExploreMenuItem[] = [
   { label: "Nostos – Feel Romania", children: nostosLinks },
   { slug: "odyssey", name: "Odyssey – Imersiune lingvistică în Grecia" },
   { label: "Călătorii personalizate", children: customTripLinks },
+  {
+    slug: "ghid-greaca-pentru-calatorie",
+    name: "Ghid cadou – Greaca pentru călătorie",
+    href: "/ghid-greaca-pentru-calatorie",
+  },
 ]
 
 export function isExploreGroup(item: ExploreMenuItem): item is ExploreGroup {
@@ -42,7 +51,7 @@ export function isExploreGroup(item: ExploreMenuItem): item is ExploreGroup {
 }
 
 const allExploreLinks: ExploreLink[] = [
-  ...exploreMenu.flatMap((item) => (isExploreGroup(item) ? item.children : [item])),
+  ...exploreMenu.flatMap((item) => (isExploreGroup(item) ? item.children : [item])).filter((link) => !link.href),
   ...hiddenLinks,
   { slug: "b2b-parteneri", name: "B2B/ Parteneri" },
 ]
