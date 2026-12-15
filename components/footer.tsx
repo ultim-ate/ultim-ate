@@ -15,7 +15,7 @@ function WhatsAppIcon({ className }: { className?: string }) {
 const socialLinks = [
   { icon: Instagram, label: "Instagram", href: "https://www.instagram.com/greeksteps09/" },
   { icon: Facebook, label: "Facebook", href: "https://www.facebook.com/profile.php?id=61590037364511" },
-  { icon: WhatsAppIcon, label: "WhatsApp", href: "https://wa.me/40726803296" },
+  { icon: WhatsAppIcon, label: "WhatsApp", href: "https://wa.me/40773588701" },
 ]
 
 const linkClass = "text-sm text-background/80 transition-colors hover:text-background"
@@ -77,15 +77,15 @@ export function Footer() {
               className="h-auto w-full max-w-72 rounded-md"
             />
             <div className="flex items-center gap-3 text-base text-background/80">
-              <a href="tel:+40726803296" className="flex items-center gap-2 transition-colors hover:text-background">
+              <a href="tel:+40773588701" className="flex items-center gap-2 transition-colors hover:text-background">
                 <Phone className="size-4" aria-hidden="true" />
-                0726803296
+                +40 773588701
               </a>
               <span aria-hidden="true" className="text-background/40">
                 |
               </span>
               <a
-                href="https://wa.me/40726803296"
+                href="https://wa.me/40773588701"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="transition-colors hover:text-background"

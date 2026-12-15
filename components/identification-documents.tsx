@@ -89,8 +89,8 @@ export function IdentificationDocuments({ title }: { title: string }) {
             contact@greeksteps.ro
           </a>{" "}
           tel.:{" "}
-          <a href="tel:+40726803296" className="underline underline-offset-4">
-            0726803296
+          <a href="tel:+40773588701" className="underline underline-offset-4">
+            +40 773588701
           </a>
         </p>
       </div>

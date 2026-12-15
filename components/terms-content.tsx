@@ -11,7 +11,7 @@ const companyDetails = [
   "CUI: 55171636",
   "Sediul social: București, Sector 3, Str. Baba Novac nr. 8A, bl. A, sc. A, et. 11–12, ap. 1103, camera 1",
   "E-mail: contact@greeksteps.ro",
-  "Telefon: 0726803296",
+  "Telefon: +40 773588701",
 ]
 
 const sections: Section[] = [
@@ -234,7 +234,7 @@ const sections: Section[] = [
         "GREEK STEPS S.R.L.",
         "Sediul social: București, Sector 3, Str. Baba Novac nr. 8A, bl. A, sc. A, et. 11–12, ap. 1103, camera 1",
         "E-mail: contact@greeksteps.ro",
-        "Telefon: 0726803296",
+        "Telefon: +40 773588701",
         "www.greeksteps.ro",
       ].join("\n"),
     ],
