@@ -18,6 +18,8 @@ const staticRoutes = [
   "/grecia-altfel/mastiha",
   "/grecia-altfel/traditii-care-merg-mai-departe",
   "/cursuri-limba-greaca",
+  "/en/ghid-greaca-pentru-calatorie",
+  "/el/ghid-greaca-pentru-calatorie",
   "/rhodos",
   "/contact",
 ]
@@ -26,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const exploreRoutes = [
     ...exploreMenu.flatMap((item) => (isExploreGroup(item) ? item.children : [item])),
     { slug: "b2b-parteneri" },
-  ].map((link) => `/exploreaza/${link.slug}`)
+  ].map((link) => ("href" in link && link.href ? link.href : `/exploreaza/${link.slug}`))
 
   const courseRoutes = greekCourses.map((course) => `/cursuri-limba-greaca/${course.slug}`)
   const infoRoutes = footerPages.filter((page) => !page.href).map((page) => `/info/${page.slug}`)

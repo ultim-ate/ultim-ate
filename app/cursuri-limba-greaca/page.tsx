@@ -161,20 +161,6 @@ export default function CursuriLimbaGreacaPage() {
               file="/files/mazi-sta-ellinika-mini-ghid.pdf"
               downloadName="MAZI-STA-ELLINIKA-mini-ghid.pdf"
             />
-            <GuideDownload
-              id="ghid-calatorii"
-              heading="Pleci în Grecia?"
-              description="Un mini-ghid gratuit cu expresii utile pentru călătorie: la aeroport, la hotel, la restaurant, pe plajă, în transport și la cumpărături."
-              greekTitle="ΕΛΛΗΝΙΚΑ ΓΙΑ ΤΟ ΤΑΞΙΔΙ"
-              cover={{
-                src: "/images/cover-ellinika-gia-to-taxidi.png",
-                width: 811,
-                height: 1146,
-                alt: "Coperta mini-ghidului ΕΛΛΗΝΙΚΑ ΓΙΑ ΤΟ ΤΑΞΙΔΙ, cu un apus deasupra mării Egee",
-              }}
-              file="/files/ellinika-gia-to-taxidi-mini-ghid.pdf"
-              downloadName="ELLINIKA-GIA-TO-TAXIDI-mini-ghid.pdf"
-            />
           </div>
         </div>
       </main>
