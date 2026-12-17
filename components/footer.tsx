@@ -100,8 +100,12 @@ export function Footer() {
               <Mail className="size-4" aria-hidden="true" />
               contact@greeksteps.ro
             </a>
-            <div className="flex flex-col gap-1 text-base leading-relaxed text-background/80">
-              <p className="font-semibold text-background">Program</p>
+  <div className="flex flex-col gap-1 text-base leading-relaxed text-background/80">
+  <p className="font-semibold text-background">Adresa</p>
+  <p>Exclusiv Online</p>
+  </div>
+  <div className="flex flex-col gap-1 text-base leading-relaxed text-background/80">
+  <p className="font-semibold text-background">Program</p>
               <p>Luni – Vineri: 09:00 – 18:00</p>
               <p>Sâmbătă – Duminică: Închis</p>
             </div>
@@ -124,9 +128,8 @@ export function Footer() {
 
         <div className="flex flex-col gap-2 border-t border-background/20 pt-8 text-center text-base leading-relaxed text-background/70 lining-nums">
           <p className="text-pretty">
-            GREEKSTEPS.RO este un website oficial al GREEK STEPS SRL – agenție de turism
-            intermediară cu activitate exclusiv online
-          </p>
+  GREEKSTEPS.RO este un website oficial al GREEK STEPS SRL
+  </p>
 
           <p className="text-pretty">
             GREEK STEPS SRL; CUI: 55171636; J2026043697003; Licență de turism – în curs de obținere, Brevet de turism
