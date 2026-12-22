@@ -36,24 +36,7 @@ export const metadata: Metadata = {
     title: siteTitle,
     description: siteDescription,
   },
-  generator: 'v0.app',
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
-  },
+  applicationName: 'Greek Steps',
 }
 
 export default function RootLayout({
@@ -62,7 +45,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="ro" className="bg-background">
+    <html lang="ro-RO" className="bg-background">
       <body className={`${cormorant.variable} ${inter.variable} font-serif antialiased`}>
         {children}
         <Footer />
