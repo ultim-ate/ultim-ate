@@ -37,6 +37,9 @@ export const metadata: Metadata = {
     description: siteDescription,
   },
   applicationName: 'Greek Steps',
+  verification: {
+    google: 'Y8ZaA7u2-u6fO04OixEaWDilETVMiLax95fwPqjes2o',
+  },
 }
 
 export default function RootLayout({
